@@ -40,3 +40,4 @@ while (activo) {
     activo = (acciones[opcion]?.() !== false) && opcion !== '4';
 }
 
+console.log('¡Hasta luego!');
