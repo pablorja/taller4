@@ -42,3 +42,5 @@ while (activo) {
 
 console.log('¡Hasta luego!');
 //comentario de prueba para taller 3
+
+console.log
